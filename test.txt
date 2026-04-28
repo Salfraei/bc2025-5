@@ -1,0 +1,14 @@
+# GET (завантаження)
+curl.exe http://localhost:3000/200 --output cat.jpg
+
+# GET повторно (з кешу)
+curl.exe http://localhost:3000/200 --output cat2.jpg
+
+# PUT (запис вручну)
+curl.exe -X PUT http://localhost:3000/201 --data-binary "@cat.jpg"
+
+# DELETE
+curl.exe -X DELETE http://localhost:3000/201
+
+# НЕВІРНИЙ МЕТОД
+curl.exe -X POST http://localhost:3000/200

@@ -1,0 +1,21 @@
+{
+  "name": "backend-course-2025-5",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js",
+  "dev": "nodemon index.js -h localhost -p 3000 -c ./cache"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "superagent": "^8.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
